@@ -9,6 +9,7 @@ This repository is a **navigational hub** only. It has no application code. Use 
 | **Field guide (static site)** | Models, RAG stack notes, and documentation | [ai-rag-agent-guide-site](https://github.com/wchklaus97/ai-rag-agent-guide-site) |
 | **Streamlit RAG + KB** | Internal knowledge-base assistant, embeddings, `kb_rag` | [internal-kb-assistant](https://github.com/wchklaus97/internal-kb-assistant) |
 | **Rust agent CLI** | `rust-ai-agent` – terminal-oriented agent and tooling | [rust-ai-agent](https://github.com/wchklaus97/rust-ai-agent) |
+| **Monorepo (lab)** | Combined tree: CLI + Streamlit + field guide + agent docs in one clone | [rag-starter](https://github.com/wchklaus97/rag-starter) |
 
 **Live field guide (GitHub Pages):** [https://wchklaus97.github.io/ai-rag-agent-guide-site/](https://wchklaus97.github.io/ai-rag-agent-guide-site/)
 
@@ -21,7 +22,7 @@ This repository is a **navigational hub** only. It has no application code. Use 
 ## Where to edit (avoid drift)
 
 - **Source of truth for shipping changes:** the three product repositories above (each has its own PRs and `main`).
-- A local **monorepo** checkout (if you still use one) is optional; keep it in sync manually or treat it as a scratch space—**do not** assume the monorepo and the public repos match unless you re-split or copy deliberately.
+- The **[rag-starter](https://github.com/wchklaus97/rag-starter)** monorepo is the **all-in-one clone**; sync changes into the three product repos when you ship. **Do not** assume it matches them unless you have just copied or re-split.
 
 ## New GitHub Pages projects
 
